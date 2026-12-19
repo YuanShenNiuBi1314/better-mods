@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+[[mods]]
+modId="betterchain"
+version="1.0.0"
+displayName="更好连锁 BetterChain"
+authors="Better Series"
+description='''Chain supplement for the Better series: area mining that leaves ores and respects tool durability, one-click farmland and automatic torches at light level 0. Requires BetterCore.'''
+
+[[dependencies.betterchain]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.betterchain]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.betterchain]]
+    modId="bettercore"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="bettercore"
+version="1.0.0"
+displayName="更好核心 BetterCore"
+authors="Better Series"
+description='''Better 系列公共核心（Minecraft 1.21.1 / NeoForge 21.1 移植）：组别数据与分类规则、容器绑定解析、转移引擎、同步网络通道，以及背包/寻路/连锁三个功能模块。'''
+
+[[dependencies.bettercore]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bettercore]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

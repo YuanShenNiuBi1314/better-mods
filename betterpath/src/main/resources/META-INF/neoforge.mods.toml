@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+[[mods]]
+modId="betterpath"
+version="1.0.0"
+displayName="更好寻路 BetterPath"
+authors="Better Series"
+description='''Pathfinding malus (penalty) visualiser for the Better series: pick a mob's point of view, see its per-block path cost as bright green numbers and its ideal route as a red line. Requires BetterCore.'''
+
+[[dependencies.betterpath]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.betterpath]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.betterpath]]
+    modId="bettercore"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="BOTH"

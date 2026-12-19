@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="betterinventory"
+version="1.0.0"
+displayName="更好背包 BetterInventory"
+authors="Better Series"
+description='''更好的物品整理：按组别一键把背包物品转移进已命名的容器（1.21.1 NeoForge 移植）。'''
+
+[[dependencies.betterinventory]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterinventory]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterinventory]]
+modId="bettercore"
+type="required"
+versionRange="[1.0,)"
+ordering="NONE"
+side="BOTH"

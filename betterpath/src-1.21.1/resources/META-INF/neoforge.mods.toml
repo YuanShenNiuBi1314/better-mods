@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="betterpath"
+version="1.0.0"
+displayName="更好寻路 BetterPath"
+authors="Better Series"
+description='''Pathfinding malus visualiser for Minecraft 1.21.1 / NeoForge 21.1. Requires BetterCore.'''
+
+[[dependencies.betterpath]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterpath]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterpath]]
+modId="bettercore"
+type="required"
+versionRange="[1.0,)"
+ordering="NONE"
+side="BOTH"

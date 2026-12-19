@@ -1,0 +1,32 @@
+# Build intermediates
+/out/
+/release/
+/probe/
+/tmpcls/
+/META-INF/
+/build.sh
+
+# Local toolchains and dependency dumps
+/_jdk21/
+/_jdk21*.zip
+/_nf211/
+/_nf_meta.xml
+
+# Test harness and isolated game directories
+/bettertest/
+/mcgamedir/
+/mcgamedir1211/
+/mcruns/
+/mcruns1211/
+/launch_test*.py
+/tools/
+
+# Local notes and debug screenshots
+/virtualcompany-报告.md
+/*.png
+/dist/本次修复说明.md
+/dist/**/bettertest*.jar
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db

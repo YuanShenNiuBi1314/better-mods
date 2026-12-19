@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="betterinventory"
+version="1.0.0"
+displayName="更好背包 BetterInventory"
+authors="Better Series"
+description='''更好的物品整理：按组别（矿石、工具及盔甲、附魔书、农产品、装饰品等）一键把背包物品转移进已命名的容器。
+潜影盒/精妙背包用铁砧改名，箱子/末影箱/铜箱子用普通告示牌首行命名；Ctrl+Shift+左键在背包页一键整理，Ctrl+Shift+E 打开组别配置界面。
+热键不注册 KeyMapping，改为运行时探测占用，冲突时自动换键并在聊天栏提示。'''
+
+[[dependencies.betterinventory]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterinventory]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterinventory]]
+modId="bettercore"
+type="required"
+versionRange="[1.0,)"
+ordering="NONE"
+side="BOTH"

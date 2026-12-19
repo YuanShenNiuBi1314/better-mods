@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="bettercore"
+version="1.0.0"
+displayName="更好核心 BetterCore"
+authors="Better Series"
+description='''更好系列公共核心：组别数据与分类规则、容器（潜影盒/背包/箱子/末影箱/铜箱子）绑定解析、转移引擎、同步网络通道。
+只依赖 NeoForge 与原版，不硬依赖 JEI / Jade / 精妙背包；这些模组存在时由本核心做软兼容。'''
+
+[[dependencies.bettercore]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bettercore]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"

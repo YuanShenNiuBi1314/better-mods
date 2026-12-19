@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/YuanShenNiuBi1314/better-mods/issues"
+
+[[mods]]
+modId="betterchain"
+version="1.0.0"
+displayName="更好连锁 BetterChain"
+authors="Better Series"
+description='''Chain supplement for Minecraft 1.21.1 / NeoForge 21.1: area mining, one-click farmland, automatic torches. Requires BetterCore.'''
+
+[[dependencies.betterchain]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterchain]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.betterchain]]
+modId="bettercore"
+type="required"
+versionRange="[1.0,)"
+ordering="NONE"
+side="BOTH"
